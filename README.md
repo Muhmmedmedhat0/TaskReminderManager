@@ -259,9 +259,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👤 Author
 
-**Your Name**
+**Mohamed Medhat**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@Muhmmedmedhat0](https://github.com/Muhmmedmedhat0)
 
 ## 🙏 Acknowledgments
 

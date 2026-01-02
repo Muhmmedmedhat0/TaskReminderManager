@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.0] - 2026-01-02
 
 ### Added
+
 - Initial release of Task Reminder Manager
 - Add new tasks with title, description, due date, and priority
 - View all tasks with their current status
@@ -17,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Console-based menu interface
 
 ### Technical Details
+
 - Built with .NET 8.0
 - Follows clean architecture with Models and Services separation
 - In-memory task storage
@@ -24,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Planned
+
 - Data persistence to JSON/SQLite
 - Task categories and labels
 - Search and filter functionality

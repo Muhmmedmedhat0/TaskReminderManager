@@ -37,17 +37,20 @@ Before running this application, ensure you have the following installed:
 ## 📥 Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/yourusername/TaskReminderManager.git
    cd TaskReminderManager
    ```
 
 2. **Restore dependencies**
+
    ```bash
    dotnet restore
    ```
 
 3. **Build the project**
+
    ```bash
    dotnet build
    ```
@@ -72,14 +75,14 @@ When you run the application, you'll see a menu with the following options:
 
 ### Menu Options
 
-| Option | Description |
-|--------|-------------|
-| **1. Add Task** | Create a new task by entering title, description, due date, and priority |
-| **2. View Tasks** | Display all tasks with their ID, title, and status |
-| **3. Update Task** | Mark a task as completed by entering its ID |
-| **4. Delete Task** | Remove a task by entering its ID |
-| **5. View Overdue Tasks** | Show all tasks that are past their due date and not completed |
-| **6. Exit** | Close the application |
+| Option                    | Description                                                              |
+| ------------------------- | ------------------------------------------------------------------------ |
+| **1. Add Task**           | Create a new task by entering title, description, due date, and priority |
+| **2. View Tasks**         | Display all tasks with their ID, title, and status                       |
+| **3. Update Task**        | Mark a task as completed by entering its ID                              |
+| **4. Delete Task**        | Remove a task by entering its ID                                         |
+| **5. View Overdue Tasks** | Show all tasks that are past their due date and not completed            |
+| **6. Exit**               | Close the application                                                    |
 
 ### Date Format
 
@@ -126,21 +129,21 @@ namespace TaskReminderManager.Models
 }
 ```
 
-| Property | Type | Description |
-|----------|------|-------------|
-| `Id` | `int` | Unique identifier for the task |
-| `Title` | `string` | The title/name of the task |
-| `Description` | `string` | Detailed description of the task |
-| `DueDate` | `DateTime` | The deadline for the task |
-| `Priority` | `string` | Priority level (e.g., "High", "Medium", "Low") |
-| `Status` | `string` | Current status ("Pending" or "Completed") |
+| Property      | Type       | Description                                    |
+| ------------- | ---------- | ---------------------------------------------- |
+| `Id`          | `int`      | Unique identifier for the task                 |
+| `Title`       | `string`   | The title/name of the task                     |
+| `Description` | `string`   | Detailed description of the task               |
+| `DueDate`     | `DateTime` | The deadline for the task                      |
+| `Priority`    | `string`   | Priority level (e.g., "High", "Medium", "Low") |
+| `Status`      | `string`   | Current status ("Pending" or "Completed")      |
 
 #### TaskItem Methods
 
-| Method | Return Type | Description |
-|--------|-------------|-------------|
-| `MarkAsCompleted()` | `void` | Sets the task status to "Completed" |
-| `IsOverdue()` | `bool` | Returns `true` if the task is not completed and past its due date |
+| Method              | Return Type | Description                                                       |
+| ------------------- | ----------- | ----------------------------------------------------------------- |
+| `MarkAsCompleted()` | `void`      | Sets the task status to "Completed"                               |
+| `IsOverdue()`       | `bool`      | Returns `true` if the task is not completed and past its due date |
 
 ### Services
 
@@ -162,13 +165,13 @@ namespace TaskReminderManager.Services
 }
 ```
 
-| Method | Description |
-|--------|-------------|
-| `AddTask()` | Prompts user for task details and adds a new task to the list |
-| `ViewTasks()` | Displays all tasks with their ID, title, and status |
-| `UpdateTask()` | Prompts for task ID and marks the task as completed |
-| `DeleteTask()` | Prompts for task ID and removes the task from the list |
-| `ViewOverdueTasks()` | Displays all tasks that are overdue |
+| Method               | Description                                                   |
+| -------------------- | ------------------------------------------------------------- |
+| `AddTask()`          | Prompts user for task details and adds a new task to the list |
+| `ViewTasks()`        | Displays all tasks with their ID, title, and status           |
+| `UpdateTask()`       | Prompts for task ID and marks the task as completed           |
+| `DeleteTask()`       | Prompts for task ID and removes the task from the list        |
+| `ViewOverdueTasks()` | Displays all tasks that are overdue                           |
 
 ## 💡 Examples
 
